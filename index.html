@@ -152,12 +152,10 @@ margin-top:10px;
 Generate OTP
 </button>
 
-<div class="otpDisplay">
-    Here is your OTP :
+<div class="otpDisplay">Here is your OTP : 
     <b id="generatedOTP">----</b>
 </div>
-<p id="timer">
-</p>
+<p id="timer"></p>
 
 <div class="otpRow">
 
@@ -191,11 +189,9 @@ let timeLeft = 5;
 
 function generateOTP(){
 
-    let card =
-    document.getElementById("card").value;
+    let card = document.getElementById("card").value;
 
-    let mobile =
-    document.getElementById("mobile").value;
+    let mobile = document.getElementById("mobile").value;
 
     if(card.length != 16){
         alert("Enter Valid 16 Digit Card Number");
@@ -213,8 +209,7 @@ function generateOTP(){
 
     timeLeft = 5;
 
-    document.getElementById("timer").innerHTML =
-    "OTP expires in " + timeLeft + " sec";
+    document.getElementById("timer").innerHTML = "OTP expires in " + timeLeft + " sec";
 
     clearInterval(timer);
 
@@ -222,8 +217,7 @@ function generateOTP(){
 
         timeLeft--;
 
-        document.getElementById("timer").innerHTML =
-        "OTP expires in " + timeLeft + " sec";
+        document.getElementById("timer").innerHTML = "OTP expires in " + timeLeft + " sec";
 
         if(timeLeft <= 0){
 
@@ -231,11 +225,9 @@ function generateOTP(){
 
             otp = null;
 
-            document.getElementById("generatedOTP").innerHTML =
-            "Expired";
+            document.getElementById("generatedOTP").innerHTML = "Expired";
 
-            document.getElementById("timer").innerHTML =
-            "OTP Expired";
+            document.getElementById("timer").innerHTML =  "OTP Expired";
 
         }
 
@@ -245,16 +237,13 @@ function generateOTP(){
 
 function verifyOTP(){
 
-    let enteredOTP =
-    document.getElementById("userOTP").value;
+    let enteredOTP = document.getElementById("userOTP").value;
 
     if(otp === null){
 
-        document.getElementById("result").innerHTML =
-        " OTP Expired. Generate New OTP";
+        document.getElementById("result").innerHTML = " OTP Expired. Generate New OTP";
 
         document.getElementById("result").style.color = "red";
-
         return;
     }
 
@@ -262,23 +251,18 @@ function verifyOTP(){
 
         clearInterval(timer);
 
-        document.getElementById("result").innerHTML =
-        "OTP Accepted";
+        document.getElementById("result").innerHTML = "OTP Accepted";
 
-        document.getElementById("result").style.color =
-        "green";
+        document.getElementById("result").style.color = "green";
 
-        document.getElementById("pinSection").style.display =
-        "block";
+        document.getElementById("pinSection").style.display = "block";
 
     }
     else{
 
-        document.getElementById("result").innerHTML =
-        " OTP Rejected!";
+        document.getElementById("result").innerHTML = " OTP Rejected!";
 
-        document.getElementById("result").style.color =
-        "red";
+        document.getElementById("result").style.color =  "red";
 
     }
 
@@ -286,17 +270,13 @@ function verifyOTP(){
 
 function createPIN(){
 
-    let pin =
-    document.getElementById("pin").value;
+    let pin = document.getElementById("pin").value;
 
-    let confirmPin =
-    document.getElementById(
-    "confirmPin").value;
+    let confirmPin =  document.getElementById("confirmPin").value;
 
     if(pin.length != 4){
 
-        alert(
-        "PIN must contain 4 digits");
+        alert("PIN must contain 4 digits");
         return;
     }
 
@@ -306,27 +286,20 @@ function createPIN(){
         return;
     }
 
-    showNotification(
-    "PIN Successfully Generated");
+    showNotification("PIN Successfully Generated");
 
 }
 
 function showNotification(msg){
 
-    document.getElementById(
-    "notificationText").innerHTML =
-    msg;
+    document.getElementById("notificationText").innerHTML = msg;
 
-    document.getElementById(
-    "notification").style.top =
-    "20px";
+    document.getElementById("notification").style.top = "20px";
 }
 
 function closeNotification(){
 
-    document.getElementById(
-    "notification").style.top =
-    "-100px";
+    document.getElementById("notification").style.top = "-100px";
 }
 
 </script>
