@@ -89,6 +89,12 @@ button{
     font-size:30px;
     margin:25px 0;
 }
+.p{
+text-align:center;
+font-size:20px;
+color:red;
+margin-top:10px;
+}
 
 #result{
     text-align:center;
@@ -150,25 +156,14 @@ Generate OTP
     Here is your OTP :
     <b id="generatedOTP">----</b>
 </div>
-<p id="timer" style="
-text-align:center;
-font-size:20px;
-color:red;
-margin-top:10px;">
+<p id="timer">
 </p>
 
 <div class="otpRow">
 
-<input
-type="number"
-id="userOTP"
-placeholder="Enter OTP">
+<input type="number" id="userOTP" placeholder="Enter OTP">
 
-<button
-class="verifyBtn"
-onclick="verifyOTP()">
-Verify
-</button>
+<button class="verifyBtn" onclick="verifyOTP()">Verify</button>
 
 </div>
 
@@ -177,22 +172,12 @@ Verify
 <div id="pinSection">
 
 <label>New 4 Digit PIN</label>
-<input
-type="password"
-id="pin"
-maxlength="4">
+<input type="password" id="pin" maxlength="4">
 
 <label>Confirm PIN</label>
-<input
-type="password"
-id="confirmPin"
-maxlength="4">
+<input type="password" id="confirmPin" maxlength="4">
 
-<button
-class="setBtn"
-onclick="createPIN()">
-Set PIN
-</button>
+<button class="setpin" onclick="createPIN()">Set PIN</button>
 
 </div>
 
